@@ -1,0 +1,6 @@
+{
+  "name": "Velvet Connect",
+  "description": "Premium adult matchmaking coordination lounge and candidate career portal based in Sevoke Road, Siliguri.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
